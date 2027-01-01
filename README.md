@@ -18,7 +18,7 @@ Hey, I'm **Deneshkar** — a Software Engineering undergraduate at **SLIIT, Sri 
 
 I enjoy taking an idea, understanding the problem behind it, and turning it into something people can actually use. Most of my work sits around full-stack development, backend engineering and exploring how AI can make software more useful.
 
-I'm still learning, experimenting and figuring out how to build better systems. I care about understanding the *why* behind the code, not just getting it to run.
+I'm still learning, experimenting and figuring out how to build better systems. I care about understanding the _why_ behind the code, not just getting it to run.
 
 **A few things I enjoy working on:**
 
@@ -33,12 +33,12 @@ I'm still learning, experimenting and figuring out how to build better systems. 
 
 A few areas I'm spending time on:
 
-| Area | What I'm exploring |
-|:--|:--|
-| **Backend engineering** | API design, authentication, data modelling and application architecture |
-| **Full-stack development** | Building complete products with React and modern backend technologies |
-| **Agentic AI** | Multi-agent workflows, tool use and practical AI applications |
-| **Software foundations** | System design, data structures and algorithms, and engineering principles |
+| Area                       | What I'm exploring                                                        |
+| :------------------------- | :------------------------------------------------------------------------ |
+| **Backend engineering**    | API design, authentication, data modelling and application architecture   |
+| **Full-stack development** | Building complete products with React and modern backend technologies     |
+| **Agentic AI**             | Multi-agent workflows, tool use and practical AI applications             |
+| **Software foundations**   | System design, data structures and algorithms, and engineering principles |
 
 <img src="assets/branding/section-divider.svg" alt="" width="100%" />
 
@@ -47,6 +47,7 @@ A few areas I'm spending time on:
 A selection of projects that reflect what I've been learning and building. Each one has taught me something different about designing and developing software.
 
 ### 01 — Sahana
+
 **Photocopy Shop Management System**
 
 A full-stack web application for managing a photocopy shop workflow, from browsing print services to handling customer requests.
@@ -59,6 +60,7 @@ A full-stack web application for managing a photocopy shop workflow, from browsi
 <sub>React · Vite · Tailwind CSS · Node.js · MongoDB</sub>
 
 ### 02 — FoodFlow
+
 **Food Ordering Management System**
 
 A web and mobile-oriented food ordering platform with customer and administrator workflows.
@@ -71,6 +73,7 @@ A web and mobile-oriented food ordering platform with customer and administrator
 <sub>React Native · Expo · Node.js · MongoDB Atlas</sub>
 
 ### 03 — Library Management System
+
 **Library Management System · Spring Boot MVC**
 
 A library application covering the core circulation process and administrative operations.
@@ -83,6 +86,7 @@ A library application covering the core circulation process and administrative o
 <sub>Java · Spring Boot · Thymeleaf · MySQL</sub>
 
 ### 04 — MediAssist AI
+
 **Emergency Health Assistant**
 
 An AI-assisted project exploring how specialised agents can support an emergency health-assistance workflow.
@@ -95,6 +99,7 @@ An AI-assisted project exploring how specialised agents can support an emergency
 <sub>Python · Google ADK · Multi-Agent AI · Groq LLM</sub>
 
 ### 05 — Customer Churn AI
+
 **Prediction & Explainability System**
 
 A machine-learning project focused on customer churn prediction and making model outputs easier to understand.
@@ -155,6 +160,14 @@ I like being able to look back and see the small, consistent steps behind the wo
 </div>
 
 <img src="assets/branding/section-divider.svg" alt="" width="100%" />
+
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg"
+     alt="3D GitHub contribution graph"
+     width="100%" />
+
+</div>
 
 ## 06 / A few engineering notes
 
