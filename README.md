@@ -1,375 +1,188 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--           DENESHKAR — Friendly Neighborhood Developer           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,50:E4181F,100:003DA5&height=220&section=header&text=DENESHKAR&fontSize=68&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50&desc=%F0%9F%8E%AF+Friendly+Neighborhood+Developer+%7C+Full-Stack+Engineer+%7C+LVL+3&descSize=17&descAlignY=72&descColor=FFD700" alt="Spider-Man Hero"/>
-
-</div>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=18&pause=1200&color=E4181F&center=true&vCenter=true&random=false&width=650&lines=BSc+(Hons)+Software+Engineering+%7C+Year+3;Full-Stack+Developer+%7C+Spring+Boot+%2B+MERN;Building+Real-World+Systems+from+the+Ground+Up;Clean+Code+%E2%80%A2+Scalable+Architecture+%E2%80%A2+Continuous+Learning)](https://git.io/typing-svg)
-
-</div>
-
----
-
-## 🕸️ THE HERO'S CODE
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║                                                                          ║
-║     ██████╗  ██████╗ ███╗   ██╗███████╗██╗ ██████╗                       ║
-║    ██╔════╝ ██╔═══██╗████╗  ██║██╔════╝██║██╔════╝                       ║
-║    ██║      ██║   ██║██╔██╗ ██║█████╗  ██║██║  ███╗                      ║
-║    ██║      ██║   ██║██║╚██╗██║██╔══╝  ██║██║   ██║                      ║
-║    ╚██████╗ ╚██████╔╝██║ ╚████║██║     ██║╚██████╔╝                      ║
-║     ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝     ╚═╝ ╚═════╝                       ║
-║                                                                          ║
-║                  🕷️  FRIENDLY NEIGHBORHOOD  🕷️                           ║
-║                  ─── SOFTWARE ENGINEER ───                               ║
-║                                                                          ║
-║   "With great code comes great responsibility."                          ║
-║                                                                          ║
-║   ┌────────────────────────────────────────────────────────────────┐     ║
-║   │  HERO IDENTITY                                                 │     ║
-║   ├────────────────────────────────────────────────────────────────┤     ║
-║   │  NAME           Deneshkar                                      │     ║
-║   │  CODE NAME      Friendly Neighborhood Developer                │     ║
-║   │  SPECIALITY     Full-Stack Engineering                         │     ║
-║   │  BASE           Sri Lanka                                      │     ║
-║   │  STATUS         Actively Seeking Opportunities                 │     ║
-║   └────────────────────────────────────────────────────────────────┘     ║
-║                                                                          ║
-║   ┌────────────────────────────────────────────────────────────────┐     ║
-║   │  HERO STATS                                                    │     ║
-║   ├────────────────────────────────────────────────────────────────┤     ║
-║   │                                                                │     ║
-║   │  SPIDER-SENSE (Algorithms)   ████████████████████░░░░  75%     │     ║
-║   │  WEB-SLINGING (Frontend)     ██████████████████████░░  80%     │     ║
-║   │  WALL-CRAWLING (Backend)     ████████████████████████  90%     │     ║
-║   │  SPIDER-STRENGTH (System)    ██████████████████████░░  80%     │     ║
-║   │  TEAM WORK (Collaboration)   ████████████████████████  95%     │     ║
-║   │                                                                │     ║
-║   └────────────────────────────────────────────────────────────────┘     ║
-║                                                                          ║
-║   🕸️ COMMITS: 552    ⭐ STARS: 9    🏆 ACHIEVEMENTS: 3                     ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 🕷️ SPIDER-SKILLS
-
-<div align="center">
-
-### ⚔️ Languages
+<img src="assets/branding/journal-cover.svg" alt="Deneshkar — Building ideas into software" width="100%" />
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,python,cpp,c&theme=dark" alt="languages"/>
-</p>
-
-### 🎭 Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,flutter&theme=dark" alt="frontend"/>
-</p>
-
-### 🔧 Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="backend"/>
-</p>
-
-### 💎 Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="databases"/>
-</p>
-
-### 🧰 Tools & Tech
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,maven&theme=dark" alt="tools"/>
+  <a href="https://github.com/Deneshkar"><img src="https://img.shields.io/badge/GitHub-Deneshkar-25231F?style=flat-square&logo=github&logoColor=F5F0E8" alt="GitHub" /></a>
+  <a href="https://deneshkar.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit- C66B48?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/deneshkar-punyamoorthy-450931350"><img src="https://img.shields.io/badge/LinkedIn-Connect-8C9784?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 </div>
 
----
+<img src="assets/branding/section-divider.svg" alt="" width="100%" />
 
-## 📰 DAILY BUGLE REPORTS (Currently)
+## 01 / A little about me
+
+Hey, I'm **Deneshkar** — a Software Engineering undergraduate at **SLIIT, Sri Lanka**.
+
+I enjoy taking an idea, understanding the problem behind it, and turning it into something people can actually use. Most of my work sits around full-stack development, backend engineering and exploring how AI can make software more useful.
+
+I'm still learning, experimenting and figuring out how to build better systems. I care about understanding the *why* behind the code, not just getting it to run.
+
+**A few things I enjoy working on:**
+
+- Building web applications from the ground up.
+- Designing APIs and working with databases.
+- Exploring AI-powered applications and intelligent workflows.
+- Improving the structure, usability and reliability of software.
+
+<img src="assets/branding/section-divider.svg" alt="" width="100%" />
+
+## 02 / The current chapter
+
+A few areas I'm spending time on:
+
+| Area | What I'm exploring |
+|:--|:--|
+| **Backend engineering** | API design, authentication, data modelling and application architecture |
+| **Full-stack development** | Building complete products with React and modern backend technologies |
+| **Agentic AI** | Multi-agent workflows, tool use and practical AI applications |
+| **Software foundations** | System design, data structures and algorithms, and engineering principles |
+
+<img src="assets/branding/section-divider.svg" alt="" width="100%" />
+
+## 03 / Selected work
+
+A selection of projects that reflect what I've been learning and building. Each one has taught me something different about designing and developing software.
+
+### 01 — Sahana
+**Photocopy Shop Management System**
+
+A full-stack web application for managing a photocopy shop workflow, from browsing print services to handling customer requests.
+
+- Product catalogue, cart, orders and print-request workflow.
+- Role-based access for guests, customers and administrators.
+- Admin dashboard with revenue and low-stock insights.
+- AI-assisted print option suggestions.
+
+<sub>React · Vite · Tailwind CSS · Node.js · MongoDB</sub>
+
+### 02 — FoodFlow
+**Food Ordering Management System**
+
+A web and mobile-oriented food ordering platform with customer and administrator workflows.
+
+- User and admin access control.
+- Cart, orders, payments and reviews.
+- Administrative dashboard and data handling.
+- Cross-platform direction using React Native and web technologies.
+
+<sub>React Native · Expo · Node.js · MongoDB Atlas</sub>
+
+### 03 — Library Management System
+**Library Management System · Spring Boot MVC**
+
+A library application covering the core circulation process and administrative operations.
+
+- Book catalogue and stock management.
+- Borrowing and returning workflows.
+- Overdue fine generation and payment handling.
+- Scheduled due-date reminders and notifications.
+
+<sub>Java · Spring Boot · Thymeleaf · MySQL</sub>
+
+### 04 — MediAssist AI
+**Emergency Health Assistant**
+
+An AI-assisted project exploring how specialised agents can support an emergency health-assistance workflow.
+
+- Multi-agent orchestration for different assistance tasks.
+- Symptom triage and escalation flags.
+- Step-by-step first-aid guidance with text-to-speech.
+- Lab-report summarisation and biomarker dashboard.
+
+<sub>Python · Google ADK · Multi-Agent AI · Groq LLM</sub>
+
+### 05 — Customer Churn AI
+**Prediction & Explainability System**
+
+A machine-learning project focused on customer churn prediction and making model outputs easier to understand.
+
+- End-to-end machine-learning pipeline.
+- Class-imbalance handling and model tuning.
+- SHAP-based feature explanations.
+- Interactive analytics and prediction dashboard.
+
+<sub>Python · Scikit-learn · XGBoost · SHAP · Streamlit</sub>
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║                                                                          ║
-║   📰 ═══════════════════════════════════════════════════════════════ 📰    ║
-║   ║                  DAILY BUGLE - EXTRA!                        ║       ║
-║   ║            "Friendly Neighborhood Dev Strikes Again"         ║       ║
-║   📰 ═══════════════════════════════════════════════════════════════ 📰    ║
-║                                                                          ║
-║   ┌──────────────────────────────────────────────────────────────────┐   ║
-║   │                                                                  │   ║
-║   │  🕸️  CURRENTLY SPINNING WEBS (Building)                          │   ║
-║   │      Production-grade portfolio projects                         │   ║
-║   │      └─ Sahana | FoodFlow | MediAssist AI | Customer Churn AI    │   ║
-║   │                                                                  │   ║
-║   │  📚  TRAINING ARC (Learning)                                      │   ║
-║   │      Software Engineering Principles · System Design · DSA       │   ║
-║   │      └─ Backend Architecture · Agentic AI Systems                │   ║
-║   │                                                                  │   ║
-║   │  🎯  LOOKING FOR TEAM-UPS (Opportunities)                         │   ║
-║   │      Software Engineering Internship                             │   ║
-║   │      └─ Open to Collaborations & Open Source Contributions       │   ║
-║   │                                                                  │   ║
-║   │  🔥  POWERING UP (Improving)                                      │   ║
-║   │      UI/UX · Backend Architecture · AI Systems                   │   ║
-║   │      └─ Building Real-World Systems from the Ground Up           │   ║
-║   │                                                                  │   ║
-║   └──────────────────────────────────────────────────────────────────┘   ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
+<a href="https://github.com/Deneshkar?tab=repositories">Explore my repositories →</a>
 
 </div>
 
----
+<img src="assets/branding/section-divider.svg" alt="" width="100%" />
 
-## 🕸️ WEB ANALYTICS (Spider-Verse Stats)
+## 04 / The toolbox
 
-<br/>
+The technologies I've used across projects and learning experiments.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Deneshkar&theme=dark&hide_border=true&ring=E4181F&fire=E4181F&currStreakLabel=E4181F" alt="Web Analytics"/>
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,js,python,cpp,c" alt="Java, JavaScript, Python, C++ and C" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,flutter" alt="React, Vite, Tailwind CSS, HTML, CSS and Flutter" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Spring Boot, Node.js and Express" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,maven" alt="Git, GitHub, Postman, VS Code and Maven" />
 
 </div>
 
+<img src="assets/branding/section-divider.svg" alt="" width="100%" />
+
+## 05 / Notes from the GitHub desk
+
+I like being able to look back and see the small, consistent steps behind the work.
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Deneshkar/Deneshkar/main/profile-3d-contrib/profile-night-rainbow.svg" alt="Spider-Verse Contribution Map" width="100%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Deneshkar&hide_border=true&background=F5F0E8&ring=C66B48&fire=C66B48&currStreakLabel=25231F&sideLabels=77736C&dates=77736C&currStreakNum=25231F&sideNums=25231F" alt="GitHub contribution streak" width="70%" />
 
 </div>
 
----
+<img src="assets/branding/section-divider.svg" alt="" width="100%" />
 
-## 🎭 SPIDER-VERSE PROJECTS
+## 06 / A few engineering notes
 
-<div align="center">
+I'm learning that good software is rarely about clever code alone.
 
-### 🕸️ PROJECT 01 — Sahana Photocopy Shop Management System
+- **Understand the problem first.** A clean implementation of the wrong solution is still the wrong solution.
+- **Make the next change easier.** Code should be understandable by the person who returns to it later — including me.
+- **Think beyond the screen.** Data, APIs, security and architecture are part of the product too.
+- **Stay curious.** Read, experiment, ask questions, break things safely and learn from the process.
+- **Build, then improve.** Progress comes from finishing useful things and being honest about what can be better.
 
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-║   ║                  SPIDER-VERSE FILE #001                      ║       ║
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║                                                                          ║
-║   TYPE:    Full-Stack Web Application              THREAT LEVEL: ★★★★★   ║
-║   STACK:   React · Vite · Tailwind · Node.js · MongoDB                   ║
-║                                                                          ║
-║   ───────────────────────────────────────────────────────────────────────║
-║                                                                          ║
-║   ✦ JWT Auth + Role-Based Access (Guest / Customer / Admin)              ║
-║   ✦ Product catalog, Cart, Orders & Print Request workflow               ║
-║   ✦ Admin Dashboard with revenue & low-stock analytics                   ║
-║   ✦ AI-assisted print option suggestions module                          ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
+<img src="assets/branding/section-divider.svg" alt="" width="100%" />
 
-### 🍕 PROJECT 02 — FoodFlow · Food Order Management System
+## 07 / Say hello
 
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-║   ║                  SPIDER-VERSE FILE #002                      ║       ║
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║                                                                          ║
-║   TYPE:    Cross-Platform Mobile + Web App        THREAT LEVEL: ★★★★☆    ║
-║   STACK:   React Native (Expo) · Node.js · MongoDB Atlas                 ║
-║                                                                          ║
-║   ───────────────────────────────────────────────────────────────────────║
-║                                                                          ║
-║   ✦ Role-based access control (Admin / User)                             ║
-║   ✦ Cart, Orders, Payments & Reviews modules                             ║
-║   ✦ Real-time data handling + Admin Dashboard                            ║
-║   ✦ Cross-platform: Web & Mobile support                                 ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-### 📚 PROJECT 03 — Library Management System (Spring Boot MVC)
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-║   ║                  SPIDER-VERSE FILE #003                      ║       ║
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║                                                                          ║
-║   TYPE:    Enterprise-Grade Backend App           THREAT LEVEL: ★★★★★    ║
-║   STACK:   Java · Spring Boot · Thymeleaf · MySQL                        ║
-║                                                                          ║
-║   ───────────────────────────────────────────────────────────────────────║
-║                                                                          ║
-║   ✦ Session-based Auth + Role-based Access (User / Admin)                ║
-║   ✦ Book catalog, Borrow/Return flow & stock management                  ║
-║   ✦ Overdue fine generation & Admin fine payment handling                ║
-║   ✦ Scheduled tasks for due-date reminders & notifications               ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-### 🏥 PROJECT 04 — MediAssist AI · Emergency Health Assistant
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-║   ║                  SPIDER-VERSE FILE #004                      ║       ║
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║                                                                          ║
-║   TYPE:    Production Agentic AI System           THREAT LEVEL: ★★★★★    ║
-║   STACK:   Google ADK · Multi-Agent AI · Python · Groq LLM               ║
-║                                                                          ║
-║   ───────────────────────────────────────────────────────────────────────║
-║                                                                          ║
-║   ✦ Multi-Agent Orchestrator (Triage, First Aid, Medicine, etc.)         ║
-║   ✦ Real-time symptom triage with severity flags & escalation            ║
-║   ✦ Step-by-step First Aid guidance with Text-to-Speech                  ║
-║   ✦ Medical Lab Report Summariser with biomarker dashboard               ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-### 📊 PROJECT 05 — Customer Churn AI · Prediction & Explainability System
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-║   ║                  SPIDER-VERSE FILE #005                      ║       ║
-║   🕸️ ═══════════════════════════════════════════════════════════════ 🕸️  ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║                                                                          ║
-║   TYPE:    Machine Learning & XAI Platform        THREAT LEVEL: ★★★★★    ║
-║   STACK:   Python · Scikit-learn · XGBoost · SHAP · Streamlit            ║
-║                                                                          ║
-║   ───────────────────────────────────────────────────────────────────────║
-║                                                                          ║
-║   ✦ End-to-end ML pipeline with class imbalance handling & tuning        ║
-║   ✦ Explainable AI (SHAP) for transparent, feature-level reasoning       ║
-║   ✦ Interactive Streamlit analytics dashboard & real-time predictions    ║
-║   ✦ Multi-metric evaluation (ROC-AUC, Precision-Recall, F1)              ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 🦸 SPIDER-POWERS (Engineering Competencies)
+I'm always glad to connect with people who enjoy learning, building and sharing ideas.
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║                                                                          ║
-║                    🕸️ SPIDER-POWERS UNLOCKED 🕸️                          ║
-║                                                                          ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║                                                                          ║
-║   🔌 WEB-SHOOTER (API Design)      REST APIs · MVC · Spring Boot          ║
-║   🔐 SPIDER-SENSE (Security)       JWT Auth · bcrypt · RBAC               ║
-║   🗃️ SPIDER-MANAGE (Data)          MongoDB · MySQL · Schema Design       ║
-║   🏗️ SPIDER-MOBILE (Architecture)  Design Patterns · Microservices       ║
-║   🛠️ SPIDER-REPAIR (Engineering)   Git · Code Review · Debugging         ║
-║   🎨 SPIDER-SUIT (Frontend)        Responsive UI · UX Design              ║
-║   🤖 SPIDER-BOT (AI/ML)            Google ADK · Multi-Agent · LLM         ║
-║   📐 SPIDER-MATH (CS Fundamentals) DSA · OOP · DBMS · OS · SE             ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
+<a href="https://github.com/Deneshkar"><img src="https://img.shields.io/badge/GitHub-25231F?style=for-the-badge&logo=github&logoColor=F5F0E8" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/deneshkar-punyamoorthy-450931350"><img src="https://img.shields.io/badge/LinkedIn-8C9784?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:deneshkar015@gmail.com"><img src="https://img.shields.io/badge/Email-C66B48?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://deneshkar.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-25231F?style=for-the-badge&logo=googlechrome&logoColor=F5F0E8" alt="Portfolio" /></a>
 
-</div>
+<br /><br />
 
----
+<img src="assets/branding/developer-stamp.svg" alt="Friendly Neighborhood Developer stamp" width="150" />
 
-## 💬 UNCLE BEN'S WISDOM (Philosophy)
-
-<div align="center">
-
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│                                                                          │
-│   "With great power comes great responsibility."                         │
-│                         — Uncle Ben                                      │
-│                                                                          │
-│   "A good software engineer doesn't just write code —                    │
-│    they architect solutions that stand the test of time."                │
-│                                                                          │
-│   ✔  Write code that a future-you can understand                         │
-│   ✔  Think in systems, not just in features                              │
-│   ✔  Solve the real problem, not the surface problem                     │
-│   ✔  Ship, iterate, and always keep learning                             │
-│   ✔  Debugging is half the craft — embrace it                            │
-│                                                                          │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
-
-</div>
-
----
-
-## 🕸️ JOIN THE SPIDER-VERSE (Connect)
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Deneshkar-E4181F?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a)](https://github.com/Deneshkar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-003DA5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a)](https://www.linkedin.com/in/deneshkar-punyamoorthy-450931350)
-[![Email](https://img.shields.io/badge/Email-Contact-E4181F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a1a)](mailto:deneshkar015@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Deneshkar&color=E4181F&style=for-the-badge&label=SPIDEY+VISITORS&abbreviated=true" alt="spidey visitors"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,50:E4181F,100:003DA5&height=140&section=footer&animation=fadeIn" alt="Spider-Man Footer"/>
-
-</div>
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║                                                                          ║
-║                   🕷️ FRIENDLY NEIGHBORHOOD DEVELOPER 🕷️                  ║
-║                                                                          ║
-║              "Your Friendly Neighborhood Software Engineer"              ║
-║                                                                          ║
-║                    Built by Deneshkar                                    ║
-║              BSc (Hons) Software Engineering                             ║
-║                     Year 3 · 2026                                        ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
+<sub>Made with curiosity, patience and a lot of debugging.</sub>
 
 </div>

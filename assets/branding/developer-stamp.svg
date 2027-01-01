@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title">
+<title id="title">Friendly Neighborhood Developer stamp</title>
+<circle cx="180" cy="180" r="158" fill="none" stroke="#C66B48" stroke-width="7"/>
+<circle cx="180" cy="180" r="142" fill="none" stroke="#C66B48" stroke-width="2" stroke-dasharray="3 8"/>
+<path d="M95 180h170M180 95v170" stroke="#C66B48" stroke-width="1.5" opacity=".35"/>
+<text x="180" y="150" text-anchor="middle" fill="#C66B48" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" letter-spacing="-4">DK</text>
+<path d="M112 169h136" stroke="#C66B48" stroke-width="3"/>
+<text x="180" y="204" text-anchor="middle" fill="#C66B48" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2">FRIENDLY</text>
+<text x="180" y="230" text-anchor="middle" fill="#C66B48" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2">NEIGHBORHOOD</text>
+<text x="180" y="256" text-anchor="middle" fill="#C66B48" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2">DEVELOPER</text>
+</svg>

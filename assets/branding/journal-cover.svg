@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Deneshkar — Building ideas into software</title>
+<desc id="desc">An editorial cream cover with bold typography and a terracotta geometric motif.</desc>
+<rect width="1200" height="430" fill="#F5F0E8"/>
+<path d="M930 0h270v430H820c70-82 101-159 110-236 7-65 4-129 0-194Z" fill="#E8DFD1"/>
+<circle cx="1000" cy="215" r="126" fill="#C66B48"/>
+<circle cx="1000" cy="215" r="83" fill="none" stroke="#F5F0E8" stroke-width="2" stroke-dasharray="5 9"/>
+<path d="M913 215h174M1000 128v174" stroke="#F5F0E8" stroke-width="2" opacity=".8"/>
+<text x="66" y="58" fill="#77736C" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">PERSONAL ENGINEERING JOURNAL</text>
+<path d="M66 78H1134" stroke="#BEB5A8" stroke-width="1.5"/>
+<text x="61" y="221" fill="#25231F" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-6">DENESHKAR.</text>
+<text x="69" y="282" fill="#25231F" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="500">Building ideas into software.</text>
+<rect x="68" y="321" width="490" height="42" rx="4" fill="#C66B48"/>
+<text x="87" y="349" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.8">SOFTWARE ENGINEERING · SRI LANKA</text>
+<text x="68" y="402" fill="#77736C" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2">VOL. 01  /  2027</text>
+<text x="1134" y="402" text-anchor="end" fill="#77736C" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2">LEARN · BUILD · REFINE</text>
+</svg>
